@@ -300,16 +300,16 @@ main[data-astro-cid-tldeq5d5]{width:100%;max-width:100%;padding:2em 0 3em}.hero-
 <p>The linear models establish a baseline of RMSE ~63–69 K depending on representation. LASSO and full-descriptor regression give nearly identical results, and both outperform the PCA-based model, which shows that compressing descriptors to preserve variance does not preserve the information most useful for the target. The neural networks perform considerably better: the selected descriptor network (GELU) reaches RMSE = 42.2 K (R² = 0.808) and the fingerprint network (Tanh) reaches 48.5 K (R² = 0.746). The descriptor network’s advantage over the fingerprint network holds across all training data sizes where both converge, which suggests the gap is not just a data-volume issue. The activation function matters noticeably more for the fingerprint network than for the descriptor one.</p>
 <p>All models are still well above experimental uncertainty. The most likely reason is that melting point is set by crystal packing, which none of the inputs here, SMILES, descriptors, or fingerprints, can fully represent. Incorporating crystal structure data, calculated lattice energies, or polymorphic form labels would be the most direct way to improve predictions beyond the ceiling these models appear to be approaching.</p>
 <h2 id="references">References</h2>
-<p>[1] F. L. Nigsch, A. Bender, B. van Buuren, J. Tissen, E. Nigsch and J. B. O. Mitchell, <em>J. Chem. Inf. Model.</em>, 2006, <strong>46</strong>, 2412–2422.</p>
-<p>[2] I. Sushko, S. Novotarskyi, R. Körner, A. K. Pandya, M. Rupp, W. Teetz, S. Brandmaier, A. Abdelaziz, V. V. Prokopenko and I. V. Tetko, <em>J. Comput. Aided Mol. Des.</em>, 2011, <strong>25</strong>, 533–554.</p>
-<p>[3] J. S. Bradley, <em>Open Melting Point Dataset</em>, Figshare, 2010.</p>
-<p>[4] C. A. S. Bergstrom, U. Norinder, K. Luthman and P. Artursson, <em>J. Chem. Inf. Comput. Sci.</em>, 2002, <strong>42</strong>, 1125–1136.</p>
-<p>[5] RDKit: Open-Source Cheminformatics, <a href="https://www.rdkit.org">https://www.rdkit.org</a>.</p>
-<p>[6] F. Pedregosa <em>et al.</em>, <em>J. Mach. Learn. Res.</em>, 2011, <strong>12</strong>, 2825–2830.</p>
-<p>[7] M. Abadi <em>et al.</em>, <em>TensorFlow: Large-scale machine learning on heterogeneous systems</em>, 2015.</p>
-<p>[8] D. Rogers and M. Hahn, <em>J. Chem. Inf. Model.</em>, 2010, <strong>50</strong>, 742–754.</p>
-<p>[9] R. Tibshirani, <em>J. R. Statist. Soc. B</em>, 1996, <strong>58</strong>, 267–288.</p>
-<p>[10] D. P. Kingma and J. Ba, <em>Adam: A method for stochastic optimization</em>, arXiv:1412.6980, 2014.</p>
+<p>[1] <a href="https://doi.org/10.1021/ci060149f">F. L. Nigsch, A. Bender, B. van Buuren, J. Tissen, E. Nigsch and J. B. O. Mitchell, <em>J. Chem. Inf. Model.</em>, 2006, <strong>46</strong>, 2412–2422.</a></p>
+<p>[2] <a href="https://doi.org/10.1007/s10822-011-9440-2">I. Sushko, S. Novotarskyi, R. Körner, A. K. Pandya, M. Rupp, W. Teetz, S. Brandmaier, A. Abdelaziz, V. V. Prokopenko and I. V. Tetko, <em>J. Comput. Aided Mol. Des.</em>, 2011, <strong>25</strong>, 533–554.</a></p>
+<p>[3] <a href="https://doi.org/10.6084/m9.figshare.1031637">J. S. Bradley, <em>Open Melting Point Dataset</em>, Figshare, 2010.</a></p>
+<p>[4] <a href="https://doi.org/10.1021/ci020280x">C. A. S. Bergstrom, U. Norinder, K. Luthman and P. Artursson, <em>J. Chem. Inf. Comput. Sci.</em>, 2002, <strong>42</strong>, 1125–1136.</a></p>
+<p>[5] <a href="https://www.rdkit.org">RDKit: Open-Source Cheminformatics, https://www.rdkit.org.</a></p>
+<p>[6] <a href="https://jmlr.org/papers/v12/pedregosa11a.html">F. Pedregosa <em>et al.</em>, <em>J. Mach. Learn. Res.</em>, 2011, <strong>12</strong>, 2825–2830.</a></p>
+<p>[7] <a href="https://www.tensorflow.org/">M. Abadi <em>et al.</em>, <em>TensorFlow: Large-scale machine learning on heterogeneous systems</em>, 2015.</a></p>
+<p>[8] <a href="https://doi.org/10.1021/ci100050t">D. Rogers and M. Hahn, <em>J. Chem. Inf. Model.</em>, 2010, <strong>50</strong>, 742–754.</a></p>
+<p>[9] <a href="https://doi.org/10.1111/j.2517-6161.1996.tb02080.x">R. Tibshirani, <em>J. R. Statist. Soc. B</em>, 1996, <strong>58</strong>, 267–288.</a></p>
+<p>[10] <a href="https://arxiv.org/abs/1412.6980">D. P. Kingma and J. Ba, <em>Adam: A method for stochastic optimization</em>, arXiv:1412.6980, 2014.</a></p>
 <h2 id="appendix">Appendix</h2>
 <p>Supplementary figures referenced in the main text and additional visualisations supporting the analysis.</p>
 <blockquote>

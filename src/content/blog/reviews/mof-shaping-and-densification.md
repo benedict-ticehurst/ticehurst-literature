@@ -107,60 +107,60 @@ The six properties in Section 4 (volumetric working capacity, packing density, m
 
 ## References
 
-[1] Chen, Farha et al. Balancing volumetric and gravimetric uptake in highly porous materials for clean energy. *Science* 368, 297–303 (2020). DOI: 10.1126/science.aaz8881
+[1] [Chen, Farha et al. Balancing volumetric and gravimetric uptake in highly porous materials for clean energy. *Science* 368, 297–303 (2020). DOI: 10.1126/science.aaz8881](https://doi.org/10.1126/science.aaz8881)
 
-[2] Peng, Krungleviciute, Eryazici, Hupp, Farha, Yildirim. Methane Storage in Metal–Organic Frameworks: Current Records, Surprise Findings, and Challenges. *J. Am. Chem. Soc.* 135, 11887–11894 (2013). DOI: 10.1021/ja4045289
+[2] [Peng, Krungleviciute, Eryazici, Hupp, Farha, Yildirim. Methane Storage in Metal–Organic Frameworks: Current Records, Surprise Findings, and Challenges. *J. Am. Chem. Soc.* 135, 11887–11894 (2013). DOI: 10.1021/ja4045289](https://doi.org/10.1021/ja4045289)
 
-[3] Gómez-Gualdrón, Wang, García-Holley, Sawelewa, Argueta, Snurr, Hupp, Yildirim, Farha. Understanding Volumetric and Gravimetric Hydrogen Adsorption Trade-off in Metal–Organic Frameworks. *ACS Appl. Mater. Interfaces* 9, 33419–33428 (2017). DOI: 10.1021/acsami.7b01190
+[3] [Gómez-Gualdrón, Wang, García-Holley, Sawelewa, Argueta, Snurr, Hupp, Yildirim, Farha. Understanding Volumetric and Gravimetric Hydrogen Adsorption Trade-off in Metal–Organic Frameworks. *ACS Appl. Mater. Interfaces* 9, 33419–33428 (2017). DOI: 10.1021/acsami.7b01190](https://doi.org/10.1021/acsami.7b01190)
 
-[4] Peterson, DeCoste, Glover, Huang, Jasuja, Walton. Effects of Pelletization Pressure on the Physical and Chemical Properties of the Metal–Organic Frameworks Cu₃(BTC)₂ and UiO-66. *Micropor. Mesopor. Mater.* 179, 48–53 (2013). DOI: 10.1016/j.micromeso.2013.02.025
+[4] [Peterson, DeCoste, Glover, Huang, Jasuja, Walton. Effects of Pelletization Pressure on the Physical and Chemical Properties of the Metal–Organic Frameworks Cu₃(BTC)₂ and UiO-66. *Micropor. Mesopor. Mater.* 179, 48–53 (2013). DOI: 10.1016/j.micromeso.2013.02.025](https://doi.org/10.1016/j.micromeso.2013.02.025)
 
-[5] Bazer-Bachi, Assié, Lecocq, Harbuzaru, Falk. Towards industrial use of metal-organic framework: Impact of shaping on the MOF properties. *Powder Technol.* 255, 52–59 (2014). DOI: 10.1016/j.powtec.2013.09.013
+[5] [Bazer-Bachi, Assié, Lecocq, Harbuzaru, Falk. Towards industrial use of metal-organic framework: Impact of shaping on the MOF properties. *Powder Technol.* 255, 52–59 (2014). DOI: 10.1016/j.powtec.2013.09.013](https://doi.org/10.1016/j.powtec.2013.09.013)
 
-[6] Hindocha, Poulston. Study of the scale-up, formulation, ageing and ammonia adsorption capacity of MIL-100(Fe), Cu-BTC and CPO-27(Ni) for use in respiratory protection filters. *Faraday Discuss.* 201, 113–125 (2017). DOI: 10.1039/C7FD00090A
+[6] [Hindocha, Poulston. Study of the scale-up, formulation, ageing and ammonia adsorption capacity of MIL-100(Fe), Cu-BTC and CPO-27(Ni) for use in respiratory protection filters. *Faraday Discuss.* 201, 113–125 (2017). DOI: 10.1039/C7FD00090A](https://doi.org/10.1039/C7FD00090A)
 
-[7] Zheng, Cui, Yang, Ren, Yang, Xing. Shaping of ultrahigh-loading MOF pellet with a strongly anti-tearing binder for gas separation and storage. *Chem. Eng. J.* 354, 1075–1082 (2018). DOI: 10.1016/j.cej.2018.08.119
+[7] [Zheng, Cui, Yang, Ren, Yang, Xing. Shaping of ultrahigh-loading MOF pellet with a strongly anti-tearing binder for gas separation and storage. *Chem. Eng. J.* 354, 1075–1082 (2018). DOI: 10.1016/j.cej.2018.08.119](https://doi.org/10.1016/j.cej.2018.08.119)
 
-[8] Lv, Yan, Yan, Liu, Kang, Lu, Hu, Hu. Fabrication of CALF-20 pellets via binder optimization: Balancing mechanical integrity and CO₂ adsorption performance. *Sep. Purif. Technol.* 382 (Part 1), 135787 (2026). DOI: 10.1016/j.seppur.2025.135787
+[8] [Lv, Yan, Yan, Liu, Kang, Lu, Hu, Hu. Fabrication of CALF-20 pellets via binder optimization: Balancing mechanical integrity and CO₂ adsorption performance. *Sep. Purif. Technol.* 382 (Part 1), 135787 (2026). DOI: 10.1016/j.seppur.2025.135787](https://doi.org/10.1016/j.seppur.2025.135787)
 
-[9] Thakkar, Eastman, Al-Naddaf, Rownaghi, Rezaei. 3D-Printed Metal–Organic Framework Monoliths for Gas Adsorption Processes. *ACS Appl. Mater. Interfaces* 9, 35908–35916 (2017). DOI: 10.1021/acsami.7b11626
+[9] [Thakkar, Eastman, Al-Naddaf, Rownaghi, Rezaei. 3D-Printed Metal–Organic Framework Monoliths for Gas Adsorption Processes. *ACS Appl. Mater. Interfaces* 9, 35908–35916 (2017). DOI: 10.1021/acsami.7b11626](https://doi.org/10.1021/acsami.7b11626)
 
-[10] Wang, Rim, Song, Holmes, Jones, Lively. Cold Temperature Direct Air CO₂ Capture with Amine-Loaded Metal–Organic Framework Monoliths. *ACS Appl. Mater. Interfaces* 16, 1404–1415 (2024). DOI: 10.1021/acsami.3c13528
+[10] [Wang, Rim, Song, Holmes, Jones, Lively. Cold Temperature Direct Air CO₂ Capture with Amine-Loaded Metal–Organic Framework Monoliths. *ACS Appl. Mater. Interfaces* 16, 1404–1415 (2024). DOI: 10.1021/acsami.3c13528](https://doi.org/10.1021/acsami.3c13528)
 
-[11] Carné-Sánchez, Imaz, Cano-Sarabia, Maspoch. A spray-drying strategy for synthesis of nanoscale metal–organic frameworks and their assembly into hollow superstructures. *Nat. Chem.* 5, 203–211 (2013). DOI: 10.1038/nchem.1569
+[11] [Carné-Sánchez, Imaz, Cano-Sarabia, Maspoch. A spray-drying strategy for synthesis of nanoscale metal–organic frameworks and their assembly into hollow superstructures. *Nat. Chem.* 5, 203–211 (2013). DOI: 10.1038/nchem.1569](https://doi.org/10.1038/nchem.1569)
 
-[12] Tian, Velazquez-Garcia, Bennett, Fairen-Jimenez. Mechanically and chemically robust ZIF-8 monoliths with high volumetric adsorption capacity. *J. Mater. Chem. A* 3, 2999–3005 (2015). DOI: 10.1039/C4TA05116E
+[12] [Tian, Velazquez-Garcia, Bennett, Fairen-Jimenez. Mechanically and chemically robust ZIF-8 monoliths with high volumetric adsorption capacity. *J. Mater. Chem. A* 3, 2999–3005 (2015). DOI: 10.1039/C4TA05116E](https://doi.org/10.1039/C4TA05116E)
 
-[13] Tian, Zeng, Vulpe, Casco, Divitini, Midgley, Silvestre-Albero, Tan, Moghadam, Fairen-Jimenez. A sol–gel monolithic metal–organic framework with enhanced methane uptake. *Nat. Mater.* 17, 174–179 (2018). DOI: 10.1038/nmat5050
+[13] [Tian, Zeng, Vulpe, Casco, Divitini, Midgley, Silvestre-Albero, Tan, Moghadam, Fairen-Jimenez. A sol–gel monolithic metal–organic framework with enhanced methane uptake. *Nat. Mater.* 17, 174–179 (2018). DOI: 10.1038/nmat5050](https://doi.org/10.1038/nmat5050)
 
-[14] Connolly, Aragones-Anglada, Gandara-Loe, ... Wheatley, Fairen-Jimenez. Tuning porosity in macroscopic monolithic metal-organic frameworks for exceptional natural gas storage. *Nat. Commun.* 10, 2345 (2019). DOI: 10.1038/s41467-019-10185-1
+[14] [Connolly, Aragones-Anglada, Gandara-Loe, ... Wheatley, Fairen-Jimenez. Tuning porosity in macroscopic monolithic metal-organic frameworks for exceptional natural gas storage. *Nat. Commun.* 10, 2345 (2019). DOI: 10.1038/s41467-019-10185-1](https://doi.org/10.1038/s41467-019-10185-1)
 
-[15] Madden, O'Nolan, Rampal, ... Chapman, Fairen-Jimenez. Densified HKUST-1 Monoliths as a Route to High Volumetric and Gravimetric Hydrogen Storage Capacity. *J. Am. Chem. Soc.* 144, 13729–13739 (2022). DOI: 10.1021/jacs.2c04608
+[15] [Madden, O'Nolan, Rampal, ... Chapman, Fairen-Jimenez. Densified HKUST-1 Monoliths as a Route to High Volumetric and Gravimetric Hydrogen Storage Capacity. *J. Am. Chem. Soc.* 144, 13729–13739 (2022). DOI: 10.1021/jacs.2c04608](https://doi.org/10.1021/jacs.2c04608)
 
-[16] Çamur, Babu, Suárez del Pino, ... Madden, Maspoch, Fairen-Jimenez. Monolithic Zirconium-Based Metal–Organic Frameworks for Energy-Efficient Water Adsorption Applications. *Adv. Mater.* 35, 2209104 (2023). DOI: 10.1002/adma.202209104
+[16] [Çamur, Babu, Suárez del Pino, ... Madden, Maspoch, Fairen-Jimenez. Monolithic Zirconium-Based Metal–Organic Frameworks for Energy-Efficient Water Adsorption Applications. *Adv. Mater.* 35, 2209104 (2023). DOI: 10.1002/adma.202209104](https://doi.org/10.1002/adma.202209104)
 
-[17] Bueken, Van Velthoven, Willhammar, ... De Vos, Bennett. Gel-based morphological design of zirconium metal–organic frameworks. *Chem. Sci.* 8, 3939–3948 (2017). DOI: 10.1039/C6SC05602D
+[17] [Bueken, Van Velthoven, Willhammar, ... De Vos, Bennett. Gel-based morphological design of zirconium metal–organic frameworks. *Chem. Sci.* 8, 3939–3948 (2017). DOI: 10.1039/C6SC05602D](https://doi.org/10.1039/C6SC05602D)
 
-[18] Sutton, Sadiq, Scalzo, Seeber, Bird, Konstas, Mardel. Understanding Porosity Loss in MOF Pelletization: Intrinsic vs Extrinsic Mechanical Stability in Zn-MOF-74. *ACS Omega* 10 (46), 56450–56457 (2025). DOI: 10.1021/acsomega.5c08318
+[18] [Sutton, Sadiq, Scalzo, Seeber, Bird, Konstas, Mardel. Understanding Porosity Loss in MOF Pelletization: Intrinsic vs Extrinsic Mechanical Stability in Zn-MOF-74. *ACS Omega* 10 (46), 56450–56457 (2025). DOI: 10.1021/acsomega.5c08318](https://doi.org/10.1021/acsomega.5c08318)
 
-[19] Zacharia, Cossement, Lafi, Chahine. Volumetric hydrogen sorption capacity of monoliths prepared by mechanical densification of MOF-177. *J. Mater. Chem.* 20 (11), 2145–2151 (2010). DOI: 10.1039/B922991D
+[19] [Zacharia, Cossement, Lafi, Chahine. Volumetric hydrogen sorption capacity of monoliths prepared by mechanical densification of MOF-177. *J. Mater. Chem.* 20 (11), 2145–2151 (2010). DOI: 10.1039/B922991D](https://doi.org/10.1039/B922991D)
 
-[20] Ma, Horike. Metal–Organic Network-Forming Glasses. *Chem. Rev.* 122 (3), 4163–4203 (2022). DOI: 10.1021/acs.chemrev.1c00826
+[20] [Ma, Horike. Metal–Organic Network-Forming Glasses. *Chem. Rev.* 122 (3), 4163–4203 (2022). DOI: 10.1021/acs.chemrev.1c00826](https://doi.org/10.1021/acs.chemrev.1c00826)
 
-[21] Hou et al. (Bennett, corresponding author). Metal-organic framework crystal-glass composites. *Nat. Commun.* 10, 2580 (2019). DOI: 10.1038/s41467-019-10470-z
+[21] [Hou et al. (Bennett, corresponding author). Metal-organic framework crystal-glass composites. *Nat. Commun.* 10, 2580 (2019). DOI: 10.1038/s41467-019-10470-z](https://doi.org/10.1038/s41467-019-10470-z)
 
-[22] Liu, Purewal, Yang, Sudik, Maurer, Mueller, Ni, Siegel. MOF-5 composites exhibiting improved thermal conductivity. *Int. J. Hydrogen Energy* 37 (7), 6109–6117 (2012). DOI: 10.1016/j.ijhydene.2011.12.129
+[22] [Liu, Purewal, Yang, Sudik, Maurer, Mueller, Ni, Siegel. MOF-5 composites exhibiting improved thermal conductivity. *Int. J. Hydrogen Energy* 37 (7), 6109–6117 (2012). DOI: 10.1016/j.ijhydene.2011.12.129](https://doi.org/10.1016/j.ijhydene.2011.12.129)
 
-[23] Farrando-Pérez et al. (Silvestre-Albero, corresponding author; Casco, co-author). Improved thermal management in HKUST-1 composites upon graphite flakes incorporation: Hydrogen adsorption properties. *Int. J. Hydrogen Energy* 48 (93), 36474–36484 (2023). DOI: 10.1016/j.ijhydene.2023.05.357
+[23] [Farrando-Pérez et al. (Silvestre-Albero, corresponding author; Casco, co-author). Improved thermal management in HKUST-1 composites upon graphite flakes incorporation: Hydrogen adsorption properties. *Int. J. Hydrogen Energy* 48 (93), 36474–36484 (2023). DOI: 10.1016/j.ijhydene.2023.05.357](https://doi.org/10.1016/j.ijhydene.2023.05.357)
 
-[24] Islamov, Babaei, Anderson, Sezginel, Long, McGaughey, Gómez-Gualdrón, Wilmer. High-throughput screening of hypothetical metal-organic frameworks for thermal conductivity. *npj Comput. Mater.* 9, 11 (2023). DOI: 10.1038/s41524-022-00961-x
+[24] [Islamov, Babaei, Anderson, Sezginel, Long, McGaughey, Gómez-Gualdrón, Wilmer. High-throughput screening of hypothetical metal-organic frameworks for thermal conductivity. *npj Comput. Mater.* 9, 11 (2023). DOI: 10.1038/s41524-022-00961-x](https://doi.org/10.1038/s41524-022-00961-x)
 
-[25] DeSantis, Mason, James, Houchins, Long, Veenstra. Techno-economic Analysis of Metal–Organic Frameworks for Hydrogen and Natural Gas Storage. *Energy Fuels* 31 (2), 2024–2032 (2017). DOI: 10.1021/acs.energyfuels.6b02510
+[25] [DeSantis, Mason, James, Houchins, Long, Veenstra. Techno-economic Analysis of Metal–Organic Frameworks for Hydrogen and Natural Gas Storage. *Energy Fuels* 31 (2), 2024–2032 (2017). DOI: 10.1021/acs.energyfuels.6b02510](https://doi.org/10.1021/acs.energyfuels.6b02510)
 
-[26] Gebremariam, Al Wahedi, AlHajaj, Dumée, Karanikolos. System-level comparison and techno-economic evaluation of structured metal–organic framework adsorbents for post-combustion CO₂ capture by vacuum/pressure swing adsorption. *Chem. Eng. J.* 505, 159384 (2025). DOI: 10.1016/j.cej.2025.159384
+[26] [Gebremariam, Al Wahedi, AlHajaj, Dumée, Karanikolos. System-level comparison and techno-economic evaluation of structured metal–organic framework adsorbents for post-combustion CO₂ capture by vacuum/pressure swing adsorption. *Chem. Eng. J.* 505, 159384 (2025). DOI: 10.1016/j.cej.2025.159384](https://doi.org/10.1016/j.cej.2025.159384)
 
-[27] Peh, Farooq, Zhao. Techno-economic analysis of MOF-based adsorption cycles for postcombustion CO₂ capture from wet flue gas. *Chem. Eng. Sci.* 268, 118390 (2023). DOI: 10.1016/j.ces.2022.118390
+[27] [Peh, Farooq, Zhao. Techno-economic analysis of MOF-based adsorption cycles for postcombustion CO₂ capture from wet flue gas. *Chem. Eng. Sci.* 268, 118390 (2023). DOI: 10.1016/j.ces.2022.118390](https://doi.org/10.1016/j.ces.2022.118390)
 
-[28] Lin, Shimizu et al. A scalable metal–organic framework as a durable physisorbent for carbon dioxide capture. *Science* 374 (6574), 1464–1469 (2021). DOI: 10.1126/science.abi7281
+[28] [Lin, Shimizu et al. A scalable metal–organic framework as a durable physisorbent for carbon dioxide capture. *Science* 374 (6574), 1464–1469 (2021). DOI: 10.1126/science.abi7281](https://doi.org/10.1126/science.abi7281)
 
-[29] Moghadam, Li, Liu, Bueno-Perez, Wang, Wiggin, Wood, Fairen-Jimenez. Targeted classification of metal–organic frameworks in the Cambridge structural database (CSD). *Chem. Sci.* 11 (32), 8373–8387 (2020). DOI: 10.1039/D0SC01297A
+[29] [Moghadam, Li, Liu, Bueno-Perez, Wang, Wiggin, Wood, Fairen-Jimenez. Targeted classification of metal–organic frameworks in the Cambridge structural database (CSD). *Chem. Sci.* 11 (32), 8373–8387 (2020). DOI: 10.1039/D0SC01297A](https://doi.org/10.1039/D0SC01297A)
