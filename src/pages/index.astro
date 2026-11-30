@@ -1,7 +1,5 @@
 ---
-import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
-import headshot from '../assets/headshot.png';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -27,15 +25,6 @@ const latestPosts = (await getCollection('blog'))
 			.hero-inner {
 				max-width: 720px;
 				margin: 0 auto;
-			}
-			.headshot {
-				width: 96px;
-				height: 96px;
-				border-radius: 50%;
-				object-fit: cover;
-				margin: 0 auto 1em;
-				display: block;
-				border: 1px solid rgb(var(--gray-light));
 			}
 			.hero h1 {
 				font-size: 3em;
@@ -133,7 +122,6 @@ const latestPosts = (await getCollection('blog'))
 		<Header />
 		<section class="hero">
 			<div class="hero-inner">
-				<Image class="headshot" src={headshot} width={96} height={96} alt="Benedict D. Ticehurst" />
 				<h1>{SITE_TITLE}</h1>
 				<p class="tagline">{SITE_DESCRIPTION}</p>
 				<div class="cta">
