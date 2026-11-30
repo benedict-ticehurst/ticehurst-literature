@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import headshot from '../assets/headshot.png';
 import { SITE_TITLE } from '../consts';
 import { withBase } from '../utils';
 import HeaderLink from './HeaderLink.astro';
@@ -7,7 +9,12 @@ import ThemeToggle from './ThemeToggle.astro';
 
 <header>
 	<nav>
-		<h2><a href={withBase('/')}>{SITE_TITLE}</a></h2>
+		<h2>
+			<a href={withBase('/')} class="brand">
+				<Image class="headshot" src={headshot} width={32} height={32} alt="" />
+				{SITE_TITLE}
+			</a>
+		</h2>
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
 			<HeaderLink href="/blog">Reviews</HeaderLink>
@@ -32,6 +39,17 @@ import ThemeToggle from './ThemeToggle.astro';
 	h2 a,
 	h2 a.active {
 		text-decoration: none;
+	}
+	.brand {
+		display: flex;
+		align-items: center;
+		gap: 0.5em;
+	}
+	.headshot {
+		width: 32px;
+		height: 32px;
+		border-radius: 50%;
+		object-fit: cover;
 	}
 	nav {
 		display: flex;
