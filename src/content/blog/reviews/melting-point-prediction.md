@@ -49,11 +49,15 @@ Twenty-four molecular descriptors were calculated from SMILES strings using the 
 
 Principal component analysis was applied to the standardised descriptor matrix for all 47,450 molecules across all four datasets combined, as required. Standardisation (mean-centring and unit-variance scaling) was performed before fitting to prevent descriptors with large numerical ranges from dominating the variance decomposition. This combined fit is strictly exploratory analysis of the descriptor space; the PCA model and scaler used in the supervised regression section were refitted on the training set only, so no test-set information enters the predictive models.
 
+![Scree plot and cumulative explained variance for PCA on combined dataset descriptors](./melting-point-prediction/fig1.png)
+
 > **Figure 1.** Left: scree plot of variance explained by each principal component. Right: cumulative explained variance with reference lines at 90% and 95%. The first 10 PCs account for 92.2% of total variance; 12 PCs account for 95.4%.
 
 The first principal component (PC1) accounts for 26.4% of the total descriptor variance and is dominated by molecular size and ring-system descriptors: NumAliRing (loading 0.326), AtomNum (0.318), NumSatRing (0.308), LabuteASA (0.305), and NumStereocentres (0.286). This component broadly separates small, simple molecules from large, complex ring systems. The second component (PC2, 18.7% of variance) captures aromaticity, with strong positive loadings on NumAroRings (0.392) and NumAroCarboC (0.321), and a negative loading on SP3Hydrid (−0.285), distinguishing flat, aromatic compounds from saturated, three-dimensional ones.
 
 Together, the first twelve principal components explain 95.4% of the total descriptor variance (Figure 1), and these twelve were used as input to the PC-based linear regression model. This choice balances information retention against the risk of including lower-variance components that may encode noise rather than chemically meaningful structure.
+
+![PC1 vs PC2 scores for all four datasets overlaid](./melting-point-prediction/fig2.png)
 
 > **Figure 2.** PC1 vs PC2 scores for all four datasets overlaid. The OCHEM and Enamine training data occupy broad, overlapping regions of PC space. The Bradley and Bergstrom test molecules sit largely within the training data distribution, which supports the plausibility of generalisation, though overlap in two dimensions is not a definitive test of full chemical space coverage.
 
@@ -74,6 +78,8 @@ Fingerprint clustering used (1 − Tanimoto similarity) as the pairwise distance
 Descriptor clustering used Euclidean distance on the standardised 24-descriptor matrix, with a cutoff of 5.0 chosen by the same visual criterion. At a cutoff of 5.0, the same 200 molecules formed only 24 clusters, with the largest cluster containing over 100 molecules. Descriptors integrate many structural features into continuous values, so structurally diverse compounds can have similar descriptor profiles.
 
 The comparison (Figure M) shows the two representations are related but not equivalent: pairs that fingerprints place in the same cluster often span a wide range of descriptor distances, and vice versa. Fingerprints pick up fine-grained structural differences that continuous descriptors tend to average out.
+
+![Fingerprint dendrograms at 512, 1024, and 2048 bits](./melting-point-prediction/fig3.png)
 
 > **Figure 3.** Fingerprint dendrograms at 512, 1024, and 2048 bits (left to right) at Tanimoto distance cutoff = 0.70. The number of resolved clusters increases with bit length: 141 clusters at 512 bits, 148 at 1024 bits, and 157 at 2048 bits. Longer fingerprints encode more structural detail and suffer fewer bit collisions, resolving more distinct molecular environments.
 
@@ -116,6 +122,8 @@ LASSO (Least Absolute Shrinkage and Selection Operator) [9] was chosen over ridg
 
 The OCHEM and Enamine training data were split 90/10 into a training subset and a validation set using a random split with `random_state=42`. A random split was used rather than a dataset-level split because both OCHEM and Enamine cover similar chemical space, making either a valid source of validation data. Seven values of the regularisation parameter α were evaluated over four orders of magnitude: 0.0001, 0.001, 0.01, 0.1, 1.0, 10.0, and 100.0.
 
+![Validation R², MAE, and non-zero coefficient count vs log(alpha) for LASSO](./melting-point-prediction/fig4.png)
+
 > **Figure 4.** Left: validation R² vs log(α). Centre: validation MAE vs log(α). Right: number of non-zero LASSO coefficients vs log(α). Performance is near-constant for α ≤ 0.01, then degrades steadily. α = 0.01 was selected as it achieves the best validation R² whilst retaining 20 of 24 descriptors.
 
 The validation performance (Figure 4) is nearly insensitive to α below 0.01, with R² remaining at approximately 0.509 and MAE near 40.9 K for the smallest three values tested. Above α = 0.1, performance degrades as the regularisation becomes strong enough to shrink informative coefficients. The value α = 0.01 was selected as the best, retaining 20 of 24 descriptors while achieving the highest validation R².
@@ -152,6 +160,8 @@ The validation set selected GELU as the best activation (validation RMSE = 43.7 
 
 The improvement over the best linear model is substantial: the selected (GELU) descriptor NN reduces RMSE by 33% relative to LASSO (from 63.3 K to 42.2 K), accounting for 81% of test set variance (R² = 0.808). The size of this improvement suggests the descriptor–melting point relationship is not purely linear, and the network is likely picking up interactions between descriptors that the linear fit cannot represent.
 
+![Predicted vs experimental melting points for the selected descriptor neural network](./melting-point-prediction/fig5.png)
+
 > **Figure 5.** Predicted vs. experimental melting points for the validation-selected descriptor neural network (GELU). The scatter around the 1:1 line is approximately symmetric, with no strong systematic bias. Outliers correspond predominantly to very high melting point compounds, where crystal packing effects dominate and the descriptors are less informative.
 
 ## 9. Neural Networks: Morgan Fingerprint-Based
@@ -185,6 +195,8 @@ The training curves (Figure S) reveal that several activation functions (ReLU, S
 The selected fingerprint network (Tanh, RMSE = 48.5 K, R² = 0.746) underperforms the selected descriptor network (GELU, RMSE = 42.2 K, R² = 0.808) by 6.3 K RMSE. One interpretation is that descriptors encode domain knowledge, polarity, size, ring systems, hydrogen bonding, that directly maps onto the physical drivers of melting point, while fingerprints encode local substructural environments that require a more complex mapping to a global thermodynamic property.
 
 To test whether the gap arises from data scarcity rather than representation quality, both networks were retrained on seven progressively larger fractions of the training set (5%, 10%, 20%, 30%, 50%, 75%, and 100%), using Tanh activation throughout. Test RMSE on the combined test set was recorded at each fraction.
+
+![Learning curves for the descriptor and fingerprint neural networks](./melting-point-prediction/fig6.png)
 
 > **Figure 6.** Learning curves for the descriptor (blue) and fingerprint (red) neural networks (Tanh activation, log-scale x-axis). Both curves are non-monotonic at intermediate training sizes due to training instability; the dashed lines show the general downward trend at full and near-full data sizes.
 
@@ -242,35 +254,67 @@ All models are still well above experimental uncertainty. The most likely reason
 
 Supplementary figures referenced in the main text and additional visualisations supporting the analysis.
 
+![Distribution of experimental melting points across the four datasets](./melting-point-prediction/figG.png)
+
 > **Figure G.** Distribution of experimental melting points across the four datasets. The combined training data (OCHEM and Enamine) spans approximately 200–700 K; the Bradley and Bergstrom test sets cover a similar range. The distribution is unimodal and slightly right-skewed, with the modal melting point near 430 K.
+
+![Scatter plots of each of the 24 calculated descriptors against melting point](./melting-point-prediction/figH.png)
 
 > **Figure H.** Scatter plots of each of the 24 calculated descriptors against experimental melting point for the training set. Descriptors with the clearest trends include TPSA, MolWt, and LabuteASA, which show a broad positive correlation with melting point, while MolLogP and NumRotBond are weakly negatively correlated, consistent with the role of lipophilicity and flexibility in reducing crystal packing stability.
 
+![PC1 vs PC2 scores plotted separately for each of the four datasets](./melting-point-prediction/figI.png)
+
 > **Figure I.** PC1 vs PC2 scores plotted separately for each of the four datasets. Enamine occupies a more compact, lower-PC1 region typical of focused pharmaceutical scaffolds; OCHEM spans a wider area reflecting its heterogeneous literature origins. The Bradley and Bergstrom test sets cluster within the training distribution in both cases.
+
+![Heatmap of PCA loadings for PC1 to PC5](./melting-point-prediction/figJ.png)
 
 > **Figure J.** Heatmap of PCA loadings for PC1 to PC5. PC1 is dominated by size and ring descriptors (positive); PC2 by aromaticity (positive) versus sp³ hybridisation (negative); PC3 by heteroatom content and hydrogen-bonding capacity; PC4 and PC5 capture more subtle structural features including bridgehead and spiro atoms.
 
+![Hierarchical clustering dendrogram using Morgan fingerprint Tanimoto distance](./melting-point-prediction/figK.png)
+
 > **Figure K.** Hierarchical clustering dendrogram for the 200-molecule stratified sample using (1 − Tanimoto similarity) as the pairwise distance metric. At a cutoff of 0.70, 157 distinct clusters are identified, reflecting the high structural diversity of the dataset and the fine-grained discrimination of Morgan fingerprints.
+
+![Hierarchical clustering dendrogram using standardised descriptor Euclidean distance](./melting-point-prediction/figL.png)
 
 > **Figure L.** Hierarchical clustering dendrogram for the 200-molecule stratified sample using Euclidean distance on standardised 24-descriptor vectors. At a cutoff of 5.0, only 24 clusters are formed with the largest containing over 100 molecules, indicating that continuous descriptors aggregate structural diversity more coarsely than binary fingerprints.
 
+![Pairwise fingerprint Tanimoto distance vs descriptor Euclidean distance](./melting-point-prediction/figM.png)
+
 > **Figure M.** Scatter plot of pairwise fingerprint Tanimoto distances versus normalised pairwise descriptor Euclidean distances for all 200×199/2 molecular pairs in the clustering sample. The weak positive correlation (Pearson r = 0.317) indicates that while the two representations broadly agree on which molecules are most dissimilar, they measure different aspects of chemical space and produce markedly different cluster structures.
+
+![RMSE bar chart comparing all four linear-style models](./melting-point-prediction/figN.png)
 
 > **Figure N.** RMSE bar chart comparing all four linear-style models on the combined test set. Performance improves progressively from the PC-based Model 1 to the full-descriptor LASSO model (Model 4), though the improvement from Model 3 to Model 4 is negligible.
 
+![Predicted vs experimental melting points, Model 1 (PCA linear regression)](./melting-point-prediction/figO.png)
+
 > **Figure O.** Predicted versus experimental melting points on the combined test set for Model 1 (linear regression on top 12 principal components, R² = 0.485, RMSE = 69.0 K). The broad scatter and systematic under-prediction of high melting points reflect the information loss from PCA compression.
+
+![Predicted vs experimental melting points, Model 2 (hand-selected descriptors)](./melting-point-prediction/figP.png)
 
 > **Figure P.** Predicted versus experimental melting points for Model 2 (linear regression on 12 hand-selected descriptors, R² = 0.530, RMSE = 65.9 K). The scatter is slightly tighter than Model 1 at the upper end of the melting point range.
 
+![Predicted vs experimental melting points, Model 3 (all 24 descriptors)](./melting-point-prediction/figQ.png)
+
 > **Figure Q.** Predicted versus experimental melting points for Model 3 (linear regression on all 24 descriptors, R² = 0.566, RMSE = 63.4 K). The improvement over Models 1 and 2 is consistent across the full melting point range.
+
+![Predicted vs experimental melting points for the optimised LASSO model](./melting-point-prediction/figR.png)
 
 > **Figure R.** Predicted versus experimental melting points on the combined test set for the optimised LASSO model (α = 0.01, R² = 0.567, RMSE = 63.3 K). The scatter pattern is near-identical to Model 3, confirming that removing four collinear descriptors does not alter the model's predictive behaviour.
 
+![Training and validation loss curves for seven activations, fingerprint network](./melting-point-prediction/figS.png)
+
 > **Figure S.** Training and validation loss curves for all seven activation functions on the fingerprint neural network. Tanh shows the slowest but deepest convergence over 115 epochs; most other activations converge (or stop via early stopping) within 30 epochs, suggesting they are more susceptible to getting stuck in local minima or stopping before fully exploiting the high-dimensional fingerprint space.
+
+![Predicted vs experimental melting points for seven activations, descriptor network](./melting-point-prediction/figT.png)
 
 > **Figure T.** Predicted versus experimental melting points on the combined test set for all seven activation functions in the descriptor-based neural network. Tanh, Mish, LeakyReLU, Swish, and ReLU produce similar tight scatter patterns around the 1:1 line; ELU shows slightly wider residuals consistent with its lower R² of 0.797.
 
+![Training and validation loss curves for seven activations, descriptor network](./melting-point-prediction/figU.png)
+
 > **Figure U.** Training and validation loss curves for all seven activation functions on the descriptor-based neural network. ELU converges rapidly but to a higher loss; the remaining activations (particularly ReLU, Tanh, Swish, LeakyReLU, Mish, and GELU) show gradual convergence with the best models trained for 200–280 epochs before early stopping.
+
+![Predicted vs experimental melting points for seven activations, fingerprint network](./melting-point-prediction/figV.png)
 
 > **Figure V.** Predicted vs. experimental melting points on the test set for all seven fingerprint neural network activations. The Tanh and ELU models show the tightest scatter around the 1:1 line. The ReLU model shows a systematic compression of predictions toward the centre of the distribution, reflecting underfitting.
 

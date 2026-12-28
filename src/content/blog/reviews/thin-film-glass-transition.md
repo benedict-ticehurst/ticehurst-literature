@@ -144,6 +144,8 @@ Each section opens with its question and a short answer, and phases are cited wh
 
 This section describes the polymer model, how melts and films were prepared, the substrates and their variants, and the thermal protocols. Table 1 collects the default parameters, and Figure 1 shows the main systems.
 
+![Model systems: glasses at T = 0.2 on a 5σ film, a 2.7σ film, a free-standing film, and a dewetted film](./thin-film-glass-transition/fig01.png)
+
 > **Figure 1.** Model systems: glasses at T = 0.2, with polymer beads in red and the frozen FCC(100) crystal in blue. (a) A 5σ film on the standard crystal (εps = 0.78). (b) A 2.7σ film on εps = 1.3, whose energy Tg lies above bulk. (c) A free-standing 5σ film. (d) The same 2.7σ amount on εps = 0.5, which dewets; such films are detected and excluded (Section 3.8). Rendered with OVITO Basic 3.17.2 [20].
 
 ### 2.1 Polymer Model
@@ -163,6 +165,8 @@ Unless stated otherwise, chains have N = 50 beads. Other lengths were used for p
 Bulk melts (Phase 1) were grown as random walks at density ρ = 0.85. Overlapping beads were first pushed apart with a capped integrator under a Langevin thermostat at T = 1. The melt was then equilibrated with WCA interactions at T = 1 under a Langevin thermostat with friction Γ = 0.5τ⁻¹, following the Kremer–Grest protocol [21].
 
 A melt counted as equilibrated when its mean-square internal distance ⟨R²(n)⟩/n (MSID) had reached its plateau and did not drift, between the two halves of the run, by more than its error (Figure 2). All lengths up to N = 100 met this criterion; N = 100 needed a second run of 4×10⁶ steps, over which the mid-chain MSID moved from 1.70 to 1.72, within error.
+
+![Mean-square internal distances of equilibrated bulk melts, N = 10-100](./thin-film-glass-transition/fig02.png)
 
 > **Figure 2.** Phase 1: mean-square internal distances of the equilibrated bulk melts, N = 10–100. Every later melt was validated against this criterion.
 
@@ -354,11 +358,15 @@ One weakness remained: all those seeds came from a single melt. Phase 29 [3/4] c
 
 With the matched reference, Phase 3 cooled 15 free-standing films from about 5 to 25σ thick (Figure 3). Tg falls with thinning, reaching 0.403 at 5.2σ, 0.063 below bulk by thickness. The data follow the Keddie form with δ = 1.2–1.3 and h0 ≈ 1σ. When Tg∞ is left free in the fit it comes out at 0.464, the fixed-area bulk value, an independent confirmation that the matched reference is the right one.
 
+![Free-standing films: thickness on cooling, and thickness Tg against thickness](./thin-film-glass-transition/fig03.png)
+
 > **Figure 3.** Free-standing films (Phase 3). Left: normalised thickness on cooling at fixed area. Right: thickness Tg against thickness, with Keddie fits (bulk reference 0.466 at fixed area; 6 seeds at h=8 and 12σ).
 
 ### 4.3 Mobile Surface Layer
 
 Resolving the dynamics by depth shows why (Phase 4, Figure 4). In a 16.5σ film, the outermost layer relaxes 3 times faster than bulk at T = 0.60 and 40 times faster at 0.47. The fast region also widens on cooling: measured as the depth at which τα reaches half its bulk value, it grows from 1.5 to 4.7σ. By T = 0.47 even the centre of the film relaxes at 0.75 times the bulk τα, which is why a film as thick as 16σ still has a lower Tg.
+
+![Depth-resolved dynamics of a free-standing film](./thin-film-glass-transition/fig04.png)
 
 > **Figure 4.** Depth-resolved dynamics of a free-standing film (Phase 4). Left: Fs by depth at T=0.47. Centre: τα against depth (dashed lines: bulk). Right: width of the mobile layer on cooling, from an exponential fit and from the depth at which τα = τα(bulk)/2.
 
@@ -369,6 +377,8 @@ Film thickness says how much a whole film is shifted, but not where. Two later o
 The second observable is the α-relaxation itself, which gives each layer a dynamic Tg at τα = 100τ (Phase 35 [4/6], Figure 5c). It shows that the surface reaches deeper by motion than by energy. Relative to the film interior (0.456–0.459), the layers 1–2σ below the surface arrest about 0.066 lower, 2–3σ 0.037 lower, 3–4σ about 0.02 lower and 4–5σ about 0.01 lower. The outermost 1σ never arrests on the simulated time scale: at T = 0.40 its τα is still about 5τ, which is why it has no energy kink. Free and supported 17σ films agree within 0.003 at every depth, so the surface does not "know" what lies beneath the film.
 
 A 5σ free film is therefore surface all the way through. Its centre arrests 0.081 below a thick film's interior, and the film as a whole only below the temperature grid (Phase 36 [4/7, plus 2 by bound]). By energy the whole film is 0.11 below bulk (Phase 28).
+
+![Whole-film and layer-resolved Tg across Phases 28-38](./thin-film-glass-transition/fig05.png)
 
 > **Figure 5.** Whole-film and layer-resolved Tg (Phases 28–38). (a) Film-bulk by thickness (open) and energy (filled) for free and rough-supported films, plus the 5σ film on a frozen layer and N=1000 films (diamonds). (b) Energy Tg by bead-count layer in 17σ films (Phase 34). (c) Dynamic Tg (τα=100τ) by layer in 17 and 5σ films (Phases 35–36); open markers are post hoc extrapolations below the grid.
 
@@ -394,7 +404,11 @@ A real substrate is not smooth on the scale of a segment, so the wall was replac
 
 Yet the slow layer did not show up in the film's Tg, measured by thickness. An apparent +0.013 at h = 6 became −0.021 when a third seed was added. Making the crystal much stickier did not change this either: film Tg levelled off about 0.012 below bulk for adsorption energies from 1.3 to 5.7 per σ² (Phase 9). The free surface on the other side seemed to set a floor that the substrate could not lift. Two questions followed: how strongly is the bound layer itself shifted, and how far into the film does it reach?
 
+![Relaxation time ratio across 17σ films on rough and smooth substrates](./thin-film-glass-transition/fig06.png)
+
 > **Figure 6.** τα(z)/τα(bulk) across 17σ films on rough and smooth substrates of matched adsorption energy, T=0.47–0.60 (Phase 8). The rough εps=0.78 crystal creates a slow layer; the weak crystal and the smooth walls create fast ones. The free-surface side is unchanged.
+
+![Bead displacement over 50τ in 5σ films on weak and strong substrates](./thin-film-glass-transition/fig07.png)
 
 > **Figure 7.** How far beads move in 50τ at T=0.46 in 5σ films (Phase 44 isothermal runs, one seed). Side slices, 6σ thick: red beads have moved at least 0.5σ, yellow beads less; the crystal is blue. (a) On the weak εps=0.5 crystal the bottom layer is nearly as mobile as the film above it (35% of its beads moved, against 51%). (b) On εps=1.3 it barely moves (1%, against 34% above).
 
@@ -404,6 +418,8 @@ The first local measurement gave a dramatic answer that turned out to be wrong, 
 
 Yet it was not a glass transition (Phase 12 [2/4]). At its apparent Tg of about 0.61, the layer still relaxes in about 3τ. What freezes there is the slow *filling* of the first adsorbed layer, which keeps packing more beads as the film cools and falls out of equilibrium near 0.62. The adsorbed layer runs on two clocks: a fast segmental one, in equilibrium down to about 0.5, and a slow packing one. Slab thickness at a layered interface measures packing, not free volume. Replication could not catch this, because the artefact replicates perfectly; only a second, independent observable could.
 
+![Equal-count slab local Tg of 16.5σ films, free and supported](./thin-film-glass-transition/fig08.png)
+
 > **Figure 8.** The equal-count slab "local Tg" of 16.5σ films, free and on the rough εps=0.78 crystal. The +0.14 in the bottom slab replicated across seeds but is not a glass transition (Phase 12): slab thickness tracks the slow filling of the layered interface. The scatter of the interior slabs (±0.05) is the noise floor of this observable.
 
 Two per-bead probes in fixed bins then gave the real shift: +0.02 by the Debye–Waller factor and +0.04 by Voronoi volume at εps = 0.78, and about +0.07 on stickier crystals (Phase 13 [2/4]). A remaining anomaly at the weakest crystal, +0.16 by Voronoi volume despite fast dynamics, was a second artefact. Its reference surface slid 0.24σ on cooling as the layer filled. With bins fixed to the substrate, that layer sits at the interior Tg [3/3]. Measured by its own relaxation, the bound layer on the standard crystal is +0.05 or more above the film interior, a lower bound because it is still aging (Phase 35). On crystals stickier than the polymer it is at least +0.12 (Phase 41).
@@ -411,6 +427,8 @@ Two per-bead probes in fixed bins then gave the real shift: +0.02 by the Debye�
 ### 5.4 Substrate Reach
 
 The early probes suggested that the substrate's influence stops after about one bead layer. That was a limitation of the probes. Measured by the α-relaxation, the slowing next to the crystal, or next to a frozen layer of the same polymer, extends over 4–5σ near Tg (Phase 24 [5/5], Figure 9). At T = 0.47, τα is 13 times the interior value 1.25σ from a frozen layer and still 1.5 times at 4σ. The decay length grows on cooling, from 0.53σ at T = 0.70 to 1.48σ at 0.47. The 1τ rattle probe, in the same runs, sees only the first 1σ. Converted to temperature, the slowing is worth a local Tg rise of about +0.03 to +0.04, averaged over the first 3σ.
+
+![Reach of an interface: relaxation time and temperature shift profiles](./thin-film-glass-transition/fig09.png)
 
 > **Figure 9.** Reach of an interface (Phase 24). (a) τα(ζ) relative to the interior next to a frozen 4σ layer (solid) and the bare crystal (dashed), T=0.47–0.70. (b) The 1τ rattle probe in the same runs sees only ≈1σ. (c) τα(1/T) with VFT fits to the interior. (d) Equivalent local temperature shift at T=0.50.
 
@@ -420,7 +438,11 @@ What carries the influence that far is cooperative motion (Phase 48, post hoc, S
 
 The decisive measurement of whole films came only once a second observable was used. Up to then, thickness had placed supported films "within about 0.01 of bulk" down to 5σ (Phase 17 [2/4]; Figure 10). Energy, recorded in bit-for-bit reruns of the same coolings, told a different story (Phases 27 [2/5] and 28 [5/7], Figure 11). Every supported film on the standard crystal is resolvably below bulk: −0.012 at 17σ, −0.020 at 8σ and −0.039 at 5σ, under all five fit recipes. Thickness had not shown these films at bulk; it had simply been too noisy to resolve them. The relative result survives both observables: at 5σ the crystal recovers +0.068 of the free film's −0.106 by energy, about two thirds. In thick supported films the remaining deficit lies in the outer 3σ, under the free surface.
 
+![Synthesis of thickness Tg and local probes from Phases 3-17](./thin-film-glass-transition/fig10.png)
+
 > **Figure 10.** Synthesis made in Phase 18: thickness Tg against film thickness, and the local probes of Phases 3–17. It records the state of knowledge at that point. Supported films that appear at bulk by thickness are below bulk by energy (Figure 11), and the local Tg at the substrate depends on the probe (Section 5.3).
+
+![Thickness and energy Tg in the same runs, Phase 28](./thin-film-glass-transition/fig11.png)
 
 > **Figure 11.** Thickness and energy Tg in the same runs (Phase 28). (a) Film-bulk by both observables; by energy every film is below bulk. (b) PE per bead of 17σ films by region, showing the deficit at the free surface. (c) Per-seed values for 5σ films on the plain crystal and on a frozen layer.
 
@@ -431,6 +453,8 @@ Making the crystal stickier helps, but only up to bulk. With 30 seeds, crystals 
 Zhang, Douglas and Starr reported that a thermodynamic Tg falls with thinning on every substrate, while the dynamic Tg of the whole film rises on strongly attractive ones [16]. Within their thickness range this reproduces here (Phase 44 [6/8], Figure 12). Energy Tg falls with thinning on every crystal from εps = 0.5 to 2.0. Meanwhile the whole-film dynamic Tg of a 5σ film crosses above the thick-film interior between εps = 1.0 and 1.3 (−0.017 to +0.010), reaching +0.055 at 2.0. The split arises because the dynamic measure is dominated by the slowest beads, the bound layer, while energy weighs every bead equally.
 
 What does not reproduce is their "cloaking" [15]. If the bound layer shielded the film above it, the polymer above the first bead layer would stop depending on εps once that layer had formed. Instead it keeps slowing, from −0.054 at εps = 0.78 to −0.005 at 2.0, and its strings keep lengthening (Section 5.4). The crystal's roughness is not the reason. On smooth walls of the same adsorption energy, the third bead layer slows almost as much with wall strength (3.1 times from the middle to the strongest wall, against 3.5 times on the crystals), on nearly the same string relation (Phase 49; Section 7.5).
+
+![Dynamic Tg layer profiles and whole-film split at 5σ](./thin-film-glass-transition/fig12.png)
 
 > **Figure 12.** Dynamic Tg (τα=100τ). (a) Layer profile of 17σ films (free and supported overlap), with the first two bead layers S1, S2 at the εps=0.78 crystal. (b) 5σ films on crystals of increasing εps: S1, the rest of the film, and the whole film, relative to the 17σ interior (0.459); open triangles are bounds. (c) The split at 5σ: whole-film dynamic Tg against polymer-internal energy Tg.
 
@@ -452,6 +476,8 @@ Experiments measure an annealed sample by reheating and recooling it, and so did
 
 Phase 45 [6/7] followed the annealed excess while heating at four rates (Figure 13). It disappears at a desorption temperature Td that depends strongly on rate: on εps = 0.78, Td falls from 0.805 at the fastest heating to 0.553 at the slowest. The Kissinger activation energy, 4.95 [4.05, 5.91], matches the Arrhenius energy of a single bead's residence in the first layer, 4.41. On εps = 1.0 the corresponding energies are 5.56 and, for εps = 1.3, 5.17. Losing an annealed layer is therefore one thermally activated process, a race between the heating rate and how long a bead stays on the surface. Every reheat to 0.80 in the earlier phases lay above Td, which is why every one erased the growth. A post hoc detail is that the excess first grows by 20–35% on heating before it drops.
 
+![Desorption of the annealed layer: heating curves, Kissinger plot, Arrhenius plot](./thin-film-glass-transition/fig13.png)
+
 > **Figure 13.** Desorption of the annealed layer (Phase 45). (a) Annealed excess on heating at four rates, εps=0.78 (solid) and 1.0 (dashed). (b) Kissinger plot. (c) Arrhenius plot of first-layer residence; open symbols are censored at 1000τ.
 
 ### 6.3 Strong Sites
@@ -465,6 +491,8 @@ Phase 20 also produced the study's most instructive false alarm. With six seeds,
 Bonding chains to the crystal finally gave a layer that both grows and survives (Phase 22 [3/5]). With activated grafting, an anneal raises the grafted fraction of sites from 31% to 51%, and a reheat keeps all of it. Yet after the reheat, annealed and unannealed films have the same Tg (+0.000 ± 0.010), and fully grafted crystals give the same Tg as plain ones. A hinge fitted straight through a cooling curve containing an anneal had given a spuriously precise −0.026: the anneal leaves a step in the curve, and only a reheat measures the annealed glass.
 
 Reversible bonds, which form and break like hydrogen bonds, behaved exactly as simple kinetics predicts (Phase 42 [4/6], Figure 14). With no fitted parameter, a first-order kinetic model matches the bond excess before and after a reheat in every arm. How much a bond population remembers is set by its relaxation time, 1/(kon + koff), not by the bond lifetime. But remembering bonds is not the same as remembering a layer. One arm keeps 87% of its extra bonds but only 4% of its extra first-layer beads, because the extra bonds formed on beads already in the layer. Only the densest arm keeps a resolved bead excess (37%), and no arm moves Tg by more than ±0.004. Phase 46, which would have made bond formation thermally activated, depended on reversible bonds keeping beads; since they did so only at the densest coverage, it was skipped by agreement.
+
+![Reversible bonds: excess bonds, first-layer beads, and kept fraction](./thin-film-glass-transition/fig14.png)
 
 > **Figure 14.** Reversible bonds (Phase 42). (a) Excess site-bead bonds after annealing (filled) and after the 0.80 cycle (open), with the first-order model (×). (b) Excess first-layer beads before and after. (c) Kept bead excess against the recool Tg shift; grey band ±0.010.
 
@@ -484,7 +512,11 @@ End-tethered chains offered a last variation, and the one with a direct experime
 
 Freezing the brush matters far more than its length. Frozen chains raise the film's own energy Tg (with the film–brush and film–crystal terms removed) by +0.018 to +0.035 relative to the same brush mobile, at every length. This contrasts with the frozen floor of Section 6.6: immobile material distributed *within* the mobile polymer constrains it in a way that a boundary does not. Even so, the longest frozen brush is above bulk only by total energy (+0.021), not by the film's own energy (−0.008 [−0.025, +0.009]); the excess is the film–brush interaction term.
 
+![Films over end-tethered brushes: mobile vs frozen energy Tg shifts](./thin-film-glass-transition/fig15.png)
+
 > **Figure 15.** Films over end-tethered brushes (Phase 47). Energy Tg-bulk by (a) film PE and (b) film-internal Uf, for mobile (blue) and frozen (orange) brushes; grey line and band, no-brush film. (c) Brush-film overlap, and film beads on the crystal, at T=1.
+
+![Brush configurations at T=1 for short and long grafted chains](./thin-film-glass-transition/fig16.png)
 
 > **Figure 16.** Brush configurations at T=1 (Phase 47, seed 1): film (red), brush (magenta), anchors (yellow), crystal (blue). (a) Ng=20 forms a separate layer under the film. (b) Ng=100 is mixed through the whole film.
 
@@ -502,17 +534,23 @@ On the standard crystal, films thinner than about 4σ dewet (Phases 26, 32). On 
 
 A split by region shows what changed. The adsorbed layer itself sits +0.07 to +0.09 above bulk at every thickness, no more than in thicker films. What changes is its share of the film: one third at 5σ, one half at 3.4σ and two thirds at 2.7σ. By motion the contrast is starker. The bottom bead layer is frozen above the top of the temperature grid, at least +0.12 above bulk, while the rest of the film is at or below bulk (−0.007 and −0.016). The rise above bulk is a composition effect.
 
+![Films below 4σ on εps=1.3: energy Tg-bulk against thickness](./thin-film-glass-transition/fig17.png)
+
 > **Figure 17.** Films below 4σ on εps=1.3 (Phase 40). (a) Energy Tg-bulk against thickness (filled), with the 3.4σ film on εps=0.78 and a free 5σ film for comparison. (b) The same by polymer pair energy, which is not resolved above bulk. (c) Per-run energy Tg.
 
 ### 7.2 Energy Decomposition
 
 Total potential energy counts half of every polymer–crystal contact, and a film that is mostly bound layer has many such contacts. Splitting the energy across five crystals and four thicknesses separates the two contributions (Phase 44, Figure 18). From 8σ to the thinnest continuous film, total-PE Tg rises by +0.044 on εps = 1.3 and +0.058 on εps = 2.0. The polymer-internal energy, with the interaction term removed, rises by +0.016 [+0.002, +0.030] and +0.029 [+0.009, +0.048]. About half of the rise is the interaction term; the other half is in the polymer's own energy, and only on crystals stickier than the polymer. On weaker crystals the thinnest films dewet before any rise appears.
 
+![Energy Tg of films relative to matched bulk, against thickness and εps](./thin-film-glass-transition/fig18.png)
+
 > **Figure 18.** Energy Tg of films relative to the matched bulk, against thickness and εps (Phases 43–44; 12 films per point, 95% Welch intervals). (a) Total PE per bead, including half the polymer-substrate energy. (b) Polymer-internal energy Uint. Missing points are films that dewet. Grey: free-standing films.
 
 ### 7.3 Cooling Rate
 
 The adsorbed interface responds to cooling rate in the opposite direction to the free surface (Phase 43 [6/6], Figure 19). Per decade of slower cooling, the 2.7σ film on εps = 1.3 moves +0.023 [+0.009, +0.035] further above bulk and the 3.4σ film +0.020. The supported 5σ film barely moves, and the free 5σ film moves 0.008 further below (Section 4.5). At the slowest rate the 2.7σ film is +0.070 above bulk, and +0.034 even by the polymer's own energy (post hoc). This is not crystallisation, since there is no jump in energy and no epitaxial order. The bound layer keeps binding after the bulk has fallen out of equilibrium: its interaction energy deepens by 5%.
+
+![Cooling-rate dependence of energy Tg for adsorbed and free films](./thin-film-glass-transition/fig19.png)
 
 > **Figure 19.** Cooling-rate dependence of energy Tg (Phase 43; 12 films or melts per point). (a) Film minus bulk at the same rate. (b) Absolute values; bulk in black. Adsorbed and free interfaces move in opposite directions.
 
@@ -523,6 +561,8 @@ If the rise were purely a matter of composition, a thin film should be predictab
 The model fails, informatively. It over-predicts 3.4σ films by +0.022 to +0.037 on εps = 0.78–1.3, and 2.7σ films by +0.022 to +0.032 on εps = 1.0–1.3. It works on εps = 2.0 (−0.009 and −0.003). It also predicts almost no change with cooling rate, against the measured +0.024 per decade. Looking at the layers directly shows why. In thin films on εps ≤ 1.3, the bound layers themselves freeze lower than in a 5σ film, the first by 0.01–0.03 and the second by 0.03–0.07. A free surface within two or three bead layers weakens the bound layer. Slower cooling undoes this: in the 2.7σ film on εps = 1.3, the second layer goes from −0.049 at the fastest cooling to +0.019 at the slowest, and the model's error falls from +0.027 to −0.001.
 
 This also explains the rate result of Section 7.3. Thin adsorbed films rise relative to bulk on slower cooling because their bound layer recovers the behaviour it has in a thicker film. The composition picture is right about *why* thin films can exceed bulk, but it is quantitative only where adsorption is saturated or cooling is slow.
+
+![Layer-transfer model against measured energy Tg, and string length analysis](./thin-film-glass-transition/fig20.png)
 
 > **Figure 20.** Phase 48. (a) Layer-transfer model against measured film-bulk energy Tg (filled; squares at other cooling rates), with the null model of a thickness-independent shift (open); grey band ±0.010. (b) Measured excess (colour) and model (crosses) against the bound share of the film. (c) Post hoc: ln(τα) against L*/T within height bands (second and third bead layers, and the top 1 bead/σ²), all εps and T; dashed line fitted to the second and third layers (Section 5.4).
 
@@ -536,7 +576,11 @@ The substrate's reach does not need the rough surface. Two to three bead layers 
 
 Two of the three failed predictions expected the smooth walls to cloak the film above them and to keep a fast first layer; neither happened. The third failed narrowly: the smooth-wall points lay just outside the tolerance (mean absolute residual 0.52 against 0.5).
 
+![Smooth walls against rough crystals of equal adsorption energy](./thin-film-glass-transition/fig21.png)
+
 > **Figure 21.** Smooth walls against rough crystals of equal adsorption energy (Phase 49). (a) Energy Tg-bulk against thickness: smooth (filled, solid) and rough (open, dashed). The 2.7σ films on the weakest pair dewet. (b) τα at T=0.46 in the second and third bead layers and the top layer, against the matched crystal εps. (c) ln(τα) against L*/T for the second and third layers on smooth walls (colour) and rough crystals (grey), with the rough-crystal line.
+
+![The bound layer of a 5σ glass seen from above, on rough and smooth substrates](./thin-film-glass-transition/fig22.png)
 
 > **Figure 22.** The bound layer (the lowest 900 beads) of a 5σ glass seen from above, yellow where the in-plane bond order |ψ6| ≥ 0.5 and red elsewhere. (a) On the rough εps=2.0 crystal (blue) the beads sit in square hollows and the layer is disordered (mean |ψ6| 0.24; 5% yellow). (b) On the smooth wall of equal adsorption energy (εw=6.36) it forms hexagonal patches (mean 0.66; 74% yellow). Phases 44 and 49, seed 1, q=10⁻³.
 
@@ -554,7 +598,11 @@ Cooling rate acts on the two interfaces in opposite directions, as Phase 43 foun
 
 For comparison with experiment, the film's shift from the interior was fitted as a + J/n over 8–64σ, with n the number of monolayers. The offset a is −0.001 at both rates. J is zero at the faster rate and +0.075 [+0.023, +0.110] at the slower. J is set mainly by the 8σ film, because n times the shift falls with thickness, so these are upper estimates. Taken with σ = 1 nm, they give at most +0.004 (about 3 K) at 18 nm and under 1 K at 80 nm; with σ = 1.5 nm, at most 5 K at 18 nm.
 
+![Films at experimental thickness on the εps=1.3 crystal](./thin-film-glass-transition/fig23.png)
+
 > **Figure 23.** Films at experimental thickness on the εps=1.3 crystal (Phase 50). (a) Whole-film energy Tg-bulk against glass thickness at two cooling rates. Thicknesses are glass values at T=0.2; the 2.6–8σ points are from Phases 43 and 44. The shaded band is 18–80 nm for σ=1 nm. (b) Energy Tg of monolayer bands (900 beads each) counted from the crystal, relative to the interior of the 64σ films. (c) The same from the free surface, with the two outermost monolayers omitted. Grey bands mark ±0.01; bars are 95% bootstrap intervals.
+
+![Side slices of a thin above-bulk film and a thick experimental-scale film](./thin-film-glass-transition/fig24.png)
 
 > **Figure 24.** Side slices (6σ thick) of glasses on the εps=1.3 crystal at q=10⁻⁴, both drawn to the same scale (bar: 10σ). The crystal is blue. (a) A 2.7σ film, above bulk; yellow marks the bound layer (lowest 900 beads). (b) A 64σ film at the experimental thickness (Phase 50, seed 1); yellow marks the three monolayers raised by the crystal, purple the six monolayers lowered by the free surface, and red the bulk interior.
 
@@ -580,6 +628,8 @@ Two qualifications matter. First, the picture is qualitative, not additive. A si
 
 Second, obstacles inside the film act differently from interfaces. A frozen brush threaded through the film (Phase 47) raised the film's own Tg by +0.018 to +0.035. A frozen flat layer under the film, holding a comparable or larger amount of immobile polymer, did not (Phase 23). Immobile material distributed *within* the mobile polymer constrains it in a way that a boundary does not. Apart from stronger adsorption and composition, it is the only ingredient that resolvably raised the polymer's own Tg, and it still did not reach bulk.
 
+![Schematic of local Tg relative to bulk by height in four films](./thin-film-glass-transition/fig25.png)
+
 > **Figure 25.** The working picture (schematic, built from measured profiles). Local Tg relative to bulk by height in four films: the free-surface gradient by motion (Phase 35), and the first and second bead layers at the crystal (Phases 35, 41). In thick films the substrate surplus is confined to one or two bead layers and is outweighed by the surface deficit. In a 2.7σ film on a sticky crystal the bound layer is most of the film, but it is weakened by the nearby surface (Phase 48), which a single colour per layer does not show.
 
 ### 8.2 Ingredients Compared
@@ -601,6 +651,8 @@ Table 3 lists every ingredient tested at 5–8σ with its effect on film Tg, and
 | Mobile brush, any length | <0.01; +0.014 from Ng=10 to 100 | 47 |
 | Frozen brush | +0.02 to +0.035 in the film's own energy | 47 |
 | Thinning to <4σ on εps≥1.3 | +0.02 to +0.06 above bulk, by composition | 40–44 |
+
+![Effect of each intervention on film Tg, and fraction of annealed excess kept](./thin-film-glass-transition/fig26.png)
 
 > **Figure 26.** (a) Effect of each intervention on film Tg at 5–8σ (95% intervals; circles energy Tg, squares thickness Tg). Brush rows are relative to the no-brush film, and the frozen-brush row uses Uf. (b) Fraction of the annealed excess kept after reheating to 0.80: first-layer beads (blue) and bonds or grafts (green).
 
