@@ -30,11 +30,17 @@ const { title, description, heroImage } = Astro.props;
 				box-shadow: var(--box-shadow);
 			}
 			.prose {
-				width: 720px;
-				max-width: calc(100% - 2em);
+				width: 75%;
+				max-width: 1400px;
 				margin: auto;
 				padding: 0;
 				color: rgb(var(--gray-dark));
+			}
+			@media (max-width: 720px) {
+				.prose {
+					width: 100%;
+					max-width: calc(100% - 2em);
+				}
 			}
 			.title {
 				margin-bottom: 1.5em;
