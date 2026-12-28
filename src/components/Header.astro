@@ -23,12 +23,50 @@ import ThemeToggle from './ThemeToggle.astro';
 		<ThemeToggle />
 	</nav>
 </header>
+<script>
+	let lastY = window.scrollY;
+	let ticking = false;
+	const header = document.querySelector('header');
+
+	function onScroll() {
+		const currentY = window.scrollY;
+		if (header) {
+			if (currentY <= 80) {
+				header.classList.remove('header-hidden');
+			} else if (currentY > lastY + 4) {
+				header.classList.add('header-hidden');
+			} else if (currentY < lastY - 4) {
+				header.classList.remove('header-hidden');
+			}
+		}
+		lastY = currentY;
+		ticking = false;
+	}
+
+	window.addEventListener(
+		'scroll',
+		() => {
+			if (!ticking) {
+				requestAnimationFrame(onScroll);
+				ticking = true;
+			}
+		},
+		{ passive: true }
+	);
+</script>
 <style>
 	header {
 		margin: 0;
 		padding: 0 1em;
 		background: rgb(var(--surface));
 		box-shadow: 0 2px 8px rgba(var(--black), 5%);
+		position: sticky;
+		top: 0;
+		z-index: 100;
+		transition: transform 0.3s ease;
+	}
+	header.header-hidden {
+		transform: translateY(-100%);
 	}
 	h2 {
 		margin: 0;
