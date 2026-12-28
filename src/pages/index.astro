@@ -8,7 +8,7 @@ import { withBase } from '../utils';
 
 const latestPosts = (await getCollection('blog'))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-	.slice(0, 3);
+	.slice(0, 1);
 ---
 
 <!doctype html>
@@ -132,7 +132,7 @@ const latestPosts = (await getCollection('blog'))
 		</section>
 		<main>
 			<section class="latest">
-				<h2>Latest reviews</h2>
+				<h2>Latest review</h2>
 				<ul class="review-list">
 					{
 						latestPosts.map((post) => (
