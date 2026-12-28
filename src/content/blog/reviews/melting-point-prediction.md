@@ -7,28 +7,6 @@ pubDate: 2026-04-29
 **Benedict Ticehurst**
 *Yr 4, Machine Learning and AI, University of Southampton*
 
-## Contents
-
-1. Introduction
-2. The Datasets
-3. Molecular Descriptors
-4. Principal Component Analysis
-5. Morgan Fingerprints and Hierarchical Clustering
-   1. Hierarchical Clustering
-6. Linear Regression
-7. LASSO Regression
-8. Neural Networks: Descriptor-Based
-   1. Architecture and Training
-   2. Results
-9. Neural Networks: Morgan Fingerprint-Based
-   1. Architecture and Training
-   2. Results
-   3. Comparison with Descriptor Network and Learning Curves
-10. Discussion
-    1. What Additional Information Would Improve Future Models?
-11. Conclusion
-12. References
-
 ## 1. Introduction
 
 The melting point of an organic compound reflects the thermodynamic balance between the stability of the crystalline solid and the thermal energy required to disrupt intermolecular forces and produce the disordered liquid phase. It is determined by a complex interplay of molecular size, shape, polarity, rigidity, hydrogen-bonding capacity, aromaticity, and crystal packing symmetry. As a consequence, predicting melting point from molecular structure alone is a challenging but scientifically valuable problem. Within the pharmaceutical industry in particular, melting point is directly linked to aqueous solubility through the Yalkowsky general solubility equation, making it an important parameter for early-stage drug candidate screening [1].

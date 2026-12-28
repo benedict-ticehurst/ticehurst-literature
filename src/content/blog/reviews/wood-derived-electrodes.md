@@ -11,28 +11,6 @@ pubDate: 2026-09-15
 
 The ever-increasing demand for grid-scale and portable energy storage has intensified the search for electrode architectures that combine high power density with sustainable manufacturing. This review critically examines conventional supercapacitor and battery electrodes, highlighting how high tortuosity in their porous networks limits ion transport; and surveys wood-templated strategies that exploit the intrinsic, aligned channels of natural wood to produce low-tortuosity, self-supporting carbon electrodes. We compare two main wood-templating approaches (carbonised wood for supercapacitors; sol–gel infiltration for battery cathodes), demonstrating that wood-derived electrodes can achieve specific capacitances and rate capabilities on par with traditional designs while eliminating binders and heavy current collectors. We then appraise emerging low-tortuosity techniques, magnetic templating and 3D printing of bespoke carbon "inks", that offer precise pore control but face challenges in scalability and ink formulation. Finally, we identify key research gaps, including structural reproducibility, large-area uniformity, and the need for cradle-to-grave life-cycle assessments, and propose future directions to standardise protocols and integrate greener activation methods. Collectively, wood-templating and allied additive-manufacturing approaches represent promising pathways toward next-generation, environmentally friendly energy-storage electrodes.
 
-## Contents
-
-1. Introduction
-2. Current Charge Storage Methods
-   1. Battery Electrode
-   2. Supercapacitors
-3. Wood as a Template
-   1. Natural Abundance
-   2. Composition and Properties
-   3. Wood as a self-standing electrode
-4. Synthesis of Electrode via Wood
-   1. Carbonised Wood Supercapacitors
-   2. Wood-Templated Battery Electrodes
-5. Alternative Methods for Low-Tortuosity Structures
-   1. Magnetic Templating
-   2. 3D Printed Electrodes
-6. Realising the Potential of Wood-Derived Electrodes
-   1. Applications in Technologies
-   2. Integration into Commercial Systems
-7. Research Gaps and Future Directions
-8. Conclusion
-
 ## 1. Introduction
 
 Given the urgent need to expand grid-scale storage beyond its current capacity, simply ramping up lithium-ion battery production would require building extensive new manufacturing plants, securing vastly larger raw-material supply chains, and overhauling global logistics; an infrastructure undertaking of unprecedented scale [1]. Energy demands will only continue to grow, and this challenge motivates the search for fundamentally different storage technologies that are sustainable while minimising mineral exploitation and waste production [2]. Concurrently, as governments and industries commit to carbon neutrality, deploying renewable, regenerative feedstocks in energy devices can substantially lower lifecycle greenhouse gas emissions compared to mineral intensive chemistries.
