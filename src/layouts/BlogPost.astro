@@ -141,4 +141,11 @@ const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 		</main>
 		<Footer />
 	</body>
+	<script>
+		document.querySelectorAll('.toc a').forEach((link) => {
+			link.addEventListener('click', () => {
+				window.dispatchEvent(new Event('toc-navigate'));
+			});
+		});
+	</script>
 </html>

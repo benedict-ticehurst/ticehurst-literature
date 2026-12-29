@@ -26,16 +26,18 @@ import ThemeToggle from './ThemeToggle.astro';
 <script>
 	let lastY = window.scrollY;
 	let ticking = false;
+	let suppressShowUntil = 0;
 	const header = document.querySelector('header');
 
 	function onScroll() {
 		const currentY = window.scrollY;
 		if (header) {
-			if (currentY <= 80) {
+			const suppressed = Date.now() < suppressShowUntil;
+			if (currentY <= 80 && !suppressed) {
 				header.classList.remove('header-hidden');
 			} else if (currentY > lastY + 4) {
 				header.classList.add('header-hidden');
-			} else if (currentY < lastY - 4) {
+			} else if (currentY < lastY - 4 && !suppressed) {
 				header.classList.remove('header-hidden');
 			}
 		}
@@ -53,6 +55,14 @@ import ThemeToggle from './ThemeToggle.astro';
 		},
 		{ passive: true }
 	);
+
+	// Jumping via the table-of-contents sidebar is a big scroll in one go,
+	// which the handler above would otherwise read as "scrolling up" and
+	// pop the header back over the target heading. Force it hidden instead.
+	window.addEventListener('toc-navigate', () => {
+		header?.classList.add('header-hidden');
+		suppressShowUntil = Date.now() + 1000;
+	});
 </script>
 <style>
 	header {
